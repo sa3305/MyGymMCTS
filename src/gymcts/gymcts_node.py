@@ -168,6 +168,8 @@ class GymctsNode:
         self.parent: GymctsNode | None
         self.uuid = uuid.uuid4()
 
+        print("Initializing a node")
+                     
         if parent is None:
             self.action = None
             self.parent = None
